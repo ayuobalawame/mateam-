@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>إدارة الأصناف</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>إدارة الأصناف والأسعار والصور</h2>
+      <div class="toolbar">
+        <a class="btn muted" href="./admin.html">عودة للإدارة</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>إضافة صنف</h3>
+      <div class="row">
+        <div style="flex:2">
+          <label class="label">اسم الصنف</label>
+          <input id="item-name" class="input" type="text" placeholder="مثال: بيتزا مارجريتا" />
+        </div>
+        <div style="flex:1">
+          <label class="label">السعر (LYD)</label>
+          <input id="item-price" class="input" type="number" min="0" step="0.5" placeholder="مثال: 25" />
+        </div>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <div style="flex:1">
+          <label class="label">صورة الصنف</label>
+          <input id="item-image" class="input" type="file" accept="image/*" />
+          <div class="help">يتم تصغير الصورة تلقائياً لتقليل حجم الرابط.</div>
+        </div>
+        <div class="toolbar" style="align-items:flex-end">
+          <button id="add-item" class="btn secondary">إضافة الصنف</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>الأصناف</h3>
+      <div id="items-list" class="grid"></div>
+    </div>
+
+    <div class="card">
+      <h3>إعداد رقم واتساب لتلقي الطلبات</h3>
+      <div class="row">
+        <div style="flex:1">
+          <label class="label">رقم واتساب</label>
+          <input id="wa-number" class="input" type="tel" placeholder="مثال: 2189XXXXXXXX" />
+        </div>
+        <div class="toolbar" style="align-items:flex-end">
+          <button id="save-wa" class="btn">حفظ الرقم</button>
+        </div>
+      </div>
+      <p class="help">سيتم إرسال طلبات الزبائن لهذا الرقم عبر واتساب.</p>
+    </div>
+
+    <div class="card">
+      <h3>تصدير قائمة الطلبات</h3>
+      <p class="small">يقوم التصدير بإنشاء رابط قابل للمشاركة يعرض جميع الأصناف ويتيح للزبون الطلب مباشرة.</p>
+      <div class="toolbar" style="margin-bottom:8px">
+        <button id="export-link" class="btn">تصدير</button>
+        <button id="copy-link" class="btn muted">نسخ الرابط</button>
+        <a id="open-link" class="btn secondary" target="_blank" href="#">فتح المعاينة</a>
+      </div>
+      <input id="export-output" class="copy-input" readonly placeholder="سيظهر الرابط هنا بعد التصدير" />
+    </div>
+
+    <div class="footer">نصيحة: عدد الصور الكبير قد يطيل الرابط. حاول استخدام صور منخفضة الحجم.</div>
+  </div>
+
+  <script src="./js/menu_manager.js"></script>
+</body>
+</html>

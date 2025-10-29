@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>لوحة الإدارة</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>لوحة الإدارة</h2>
+      <div class="toolbar">
+        <a class="btn" href="./menu_manager.html">إدارة الأصناف</a>
+        <a class="btn muted" href="./index.html">تبديل الحساب</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>معلومات المطعم</h3>
+      <div id="restaurant-info" class="small">—</div>
+    </div>
+
+    <div class="card">
+      <h3>إضافة إداري جديد</h3>
+      <div class="row">
+        <div style="flex:1">
+          <label class="label">الاسم</label>
+          <input id="adm-name" class="input" type="text" placeholder="اسم الإداري" />
+        </div>
+        <div style="flex:1">
+          <label class="label">رقم الهاتف</label>
+          <input id="adm-phone" class="input" type="tel" placeholder="2189XXXXXXXX" />
+        </div>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <div style="flex:1">
+          <label class="label">كلمة السر</label>
+          <input id="adm-password" class="input" type="password" placeholder="••••••••" />
+        </div>
+        <div class="toolbar" style="align-items:flex-end">
+          <button id="add-admin" class="btn secondary">إضافة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>الإداريون</h3>
+      <div id="admins-list" class="grid"></div>
+    </div>
+
+    <div class="footer">لإضافة الأصناف والأسعار والصور، انتقل إلى صفحة إدارة الأصناف.</div>
+  </div>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>

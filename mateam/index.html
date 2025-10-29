@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تسجيل الدخول / إنشاء حساب</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>منصة إدارة المطعم</h1>
+      <span class="small">HTML + CSS + JS (بدون باك إند)</span>
+    </div>
+
+    <div class="card">
+      <div class="tabbar">
+        <button id="tab-login" class="tab active">تسجيل الدخول</button>
+        <button id="tab-register" class="tab">إنشاء حساب</button>
+      </div>
+
+      <div id="login-view">
+        <div class="row">
+          <div style="flex:1">
+            <label class="label">رقم الهاتف</label>
+            <input id="login-phone" class="input" type="tel" placeholder="مثال: 2189XXXXXXXX" />
+          </div>
+          <div style="flex:1">
+            <label class="label">كلمة السر</label>
+            <input id="login-password" class="input" type="password" placeholder="••••••••" />
+          </div>
+        </div>
+        <div class="toolbar" style="margin-top:12px">
+          <button id="login-btn" class="btn">تسجيل الدخول</button>
+        </div>
+        <p class="help">يمكنك الدخول كمدير أساسي أو كأحد الإداريين المضافين.</p>
+      </div>
+
+      <div id="register-view" style="display:none">
+        <div class="row">
+          <div style="flex:1">
+            <label class="label">اسم المستخدم</label>
+            <input id="reg-username" class="input" type="text" placeholder="اسم المستخدم" />
+          </div>
+          <div style="flex:1">
+            <label class="label">اسم المطعم</label>
+            <input id="reg-restaurant" class="input" type="text" placeholder="اسم المطعم" />
+          </div>
+        </div>
+        <div class="row" style="margin-top:8px">
+          <div style="flex:1">
+            <label class="label">رقم الهاتف</label>
+            <input id="reg-phone" class="input" type="tel" placeholder="2189XXXXXXXX" />
+          </div>
+          <div style="flex:1">
+            <label class="label">كلمة السر</label>
+            <input id="reg-password" class="input" type="password" placeholder="••••••••" />
+          </div>
+        </div>
+        <div class="toolbar" style="margin-top:12px">
+          <button id="register-btn" class="btn secondary">إنشاء حساب</button>
+        </div>
+        <p class="help">سيتم حفظ بيانات الحساب محلياً على المتصفح (localStorage).</p>
+      </div>
+    </div>
+
+    <div class="footer">© نظام طلبات المطعم – نسخة تجريبية</div>
+  </div>
+
+  <script src="./js/auth.js"></script>
+</body>
+</html>
